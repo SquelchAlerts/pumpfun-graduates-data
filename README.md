@@ -1,17 +1,17 @@
-# pump.fun graduates: what happened a few days later (Dec 2026 sample)
+# pump.fun graduates: 5 to 8 days later (Dec 2026 sample)
 
 Open data from [Squelch](https://squelchalerts.com/?utm_source=github&utm_medium=data&utm_campaign=meme_1218), a crypto alerts Telegram bot.
 
 ## What we measured
 - Our read-only recorder watched pump.fun from Dec 11 to 16, 2026 (UTC): 456,621 new coins, about 76,000 a day. It polls pump.fun's public "new" board every 20 seconds plus the PumpPortal feed, so it may miss a few.
 - 4,126 of those coins graduated to a PumpSwap pool: 0.90%.
-- We picked 400 graduates at random (graduated Dec 11 to 13, UTC) and checked each on GeckoTerminal on Dec 18, 2026 at 12:27 PM US Central.
+- We picked 400 graduates at random (graduated Dec 11 to 13, UTC) and checked each on GeckoTerminal on Dec 18, 2026 at 12:27 PM US Central, about 5 to 8 days after graduation.
 
 ## Results (400 coins)
 | Measure | Coins | Share |
 |---|---|---|
-| Zero trades in the past 24 hours | 328 | 82% |
-| Under $100 traded in the past 24 hours | 376 | 94% |
+| Zero trading volume in the past 24 hours | 328 | 82% |
+| Under $100 of trading volume in the past 24 hours | 376 | 94% |
 | Fully diluted value under $10,000 | 367 | 92% |
 | Fully diluted value of $1M or more | 7 | 1.8% |
 
