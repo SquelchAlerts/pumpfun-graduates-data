@@ -3,8 +3,9 @@
 Open data from [Squelch](https://squelchalerts.com/?utm_source=github&utm_medium=data&utm_campaign=meme_1218), a crypto alerts Telegram bot.
 
 ## What we measured
-- Our read-only recorder watched pump.fun from Dec 11 to 16, 2026 (UTC): 456,621 new coins, about 76,000 a day. It polls pump.fun's public "new" board every 20 seconds plus the PumpPortal feed, so it may miss a few.
-- 4,126 of those coins graduated to a PumpSwap pool: 0.90%.
+- Our read-only recorder watched pump.fun from Dec 11 to 16, 2026 (UTC): 302,253 new Solana coins, about 50,000 a day. It polls pump.fun's public "new" board every 20 seconds plus the PumpPortal feed, so it may miss a few.
+- 4,126 of those coins graduated to a PumpSwap pool: 1.37% (about 1 in 70).
+- Correction (Dec 18, 2026): an earlier version also counted non-Solana coins that pump.fun's board lists, and said 456,621 coins (~76,000 a day) and 0.90%. The 400-coin results below are unchanged.
 - We picked 400 graduates at random (graduated Dec 11 to 13, UTC) and checked each on GeckoTerminal on Dec 18, 2026 at 12:27 PM US Central, about 5 to 8 days after graduation.
 
 ## Results (400 coins)
